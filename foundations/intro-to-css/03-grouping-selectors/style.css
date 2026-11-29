@@ -1,1 +1,14 @@
-/* Add CSS Styling */
+.dark, .accent {
+  font-size: 28px;
+  font-family: Helvetica, Times New Roman, sans-serif;
+}
+
+.dark {
+  background-color: black;
+  color: white;
+}
+
+.accent {
+  background-color: yellow;
+  color: black;
+}
